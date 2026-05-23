@@ -1,0 +1,72 @@
+/* جنرل اسٹائلنگ - نیوی بلیو تھیم */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* یہاں اپنی بیک گراؤنڈ امیج کا لنک لگائیں */
+    background: linear-gradient(rgba(0, 0, 128, 0.8), rgba(0, 0, 128, 0.8)), 
+                url('https://images.unsplash.com/photo-1585829365295-ab7bd400c147?q=80&w=2070&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#app-container {
+    width: 90%;
+    max-width: 1000px;
+    text-align: center;
+    padding: 20px;
+}
+
+/* سرچ باکس اسٹائل */
+#search-box {
+    padding: 12px;
+    width: 300px;
+    border-radius: 25px;
+    border: none;
+    outline: none;
+    margin-right: 10px;
+}
+
+/* بٹن اسٹائل - نیوی بلیو تھیم کے ساتھ */
+button {
+    padding: 12px 25px;
+    border-radius: 25px;
+    border: none;
+    background-color: #ffcc00; /* بٹن کے لیے نمایاں رنگ */
+    color: #000080; /* ٹیکسٹ نیوی بلیو */
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #ffd700;
+    transform: scale(1.05);
+}
+
+/* کیٹیگری سیکشن */
+#category section {
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+#category p {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 8px 15px;
+    border-radius: 15px;
+    cursor: pointer;
+    border: 1px solid white;
+}
+
+#category p:hover {
+    background: white;
+    color: #000080;
+}
